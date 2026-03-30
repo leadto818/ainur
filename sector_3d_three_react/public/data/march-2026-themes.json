@@ -1,0 +1,1051 @@
+{
+  "source": "http://www.shiguang.cn/api/v1/themes/hot",
+  "month": "2026-03",
+  "days": [
+    {
+      "date": "2026-03-02",
+      "items": [
+        {
+          "theme": "美国行动",
+          "heat_score": 98.41,
+          "continuity_score": 46.01
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": 41.15,
+          "continuity_score": 3.57
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 23.0,
+          "continuity_score": -2.15
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 20.42,
+          "continuity_score": 7.62
+        },
+        {
+          "theme": "海上火箭回收",
+          "heat_score": 10.39,
+          "continuity_score": 12.82
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": -4.0,
+          "continuity_score": -15.49
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": -6.58,
+          "continuity_score": -8.6
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": -10.27,
+          "continuity_score": -7.03
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": -12.51,
+          "continuity_score": -7.36
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": -17.94,
+          "continuity_score": -0.74
+        }
+      ]
+    },
+    {
+      "date": "2026-03-03",
+      "items": [
+        {
+          "theme": "美国行动",
+          "heat_score": 6.81,
+          "continuity_score": 28.89
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": -21.17,
+          "continuity_score": -21.64
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": -23.55,
+          "continuity_score": -29.24
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": -27.99,
+          "continuity_score": -31.18
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": -30.0,
+          "continuity_score": -30.65
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": -33.03,
+          "continuity_score": -30.89
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": -39.77,
+          "continuity_score": -43.15
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": -40.68,
+          "continuity_score": -40.3
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": -41.37,
+          "continuity_score": -41.19
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": -41.42,
+          "continuity_score": -13.47
+        }
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "items": [
+        {
+          "theme": "AI变压器",
+          "heat_score": 109.19,
+          "continuity_score": 11.66
+        },
+        {
+          "theme": "海上火箭回收",
+          "heat_score": 42.9,
+          "continuity_score": -24.43
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 24.32,
+          "continuity_score": -28.6
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 20.06,
+          "continuity_score": -22.17
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 17.47,
+          "continuity_score": -26.7
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": 16.73,
+          "continuity_score": -26.56
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 13.86,
+          "continuity_score": -23.02
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 11.17,
+          "continuity_score": -27.89
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": 10.65,
+          "continuity_score": -22.03
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": 9.44,
+          "continuity_score": -13.27
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "items": [
+        {
+          "theme": "AI变压器",
+          "heat_score": 81.35,
+          "continuity_score": 59.72
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 56.24,
+          "continuity_score": 12.54
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 55.06,
+          "continuity_score": 7.81
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 54.32,
+          "continuity_score": 6.61
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 53.22,
+          "continuity_score": 10.09
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": 52.18,
+          "continuity_score": 3.99
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 52.08,
+          "continuity_score": 1.46
+        },
+        {
+          "theme": "字节Seedance",
+          "heat_score": 50.81,
+          "continuity_score": 1.79
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 49.34,
+          "continuity_score": 11.5
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": 46.22,
+          "continuity_score": 9.48
+        }
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "items": [
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 61.65,
+          "continuity_score": 16.87
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": 56.66,
+          "continuity_score": 37.9
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": 55.49,
+          "continuity_score": 12.35
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 52.91,
+          "continuity_score": 20.51
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 49.76,
+          "continuity_score": 14.11
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 47.15,
+          "continuity_score": 19.67
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 46.6,
+          "continuity_score": 5.34
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 44.67,
+          "continuity_score": 20.85
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": 42.44,
+          "continuity_score": 11.65
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": 37.36,
+          "continuity_score": 3.75
+        }
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "items": [
+        {
+          "theme": "AI变压器",
+          "heat_score": 69.11,
+          "continuity_score": 31.77
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 58.9,
+          "continuity_score": 24.45
+        },
+        {
+          "theme": "字节Seedance",
+          "heat_score": 53.25,
+          "continuity_score": 12.78
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 43.27,
+          "continuity_score": 17.75
+        },
+        {
+          "theme": "美国行动",
+          "heat_score": 23.39,
+          "continuity_score": -3.93
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 21.44,
+          "continuity_score": 4.77
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": 17.21,
+          "continuity_score": 5.4
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 16.62,
+          "continuity_score": 3.57
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 15.14,
+          "continuity_score": -1.56
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 14.22,
+          "continuity_score": 8.35
+        }
+      ]
+    },
+    {
+      "date": "2026-03-10",
+      "items": [
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 90.2,
+          "continuity_score": 13.64
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 86.91,
+          "continuity_score": 22.88
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": 75.38,
+          "continuity_score": 11.78
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 72.0,
+          "continuity_score": 6.56
+        },
+        {
+          "theme": "海上火箭回收",
+          "heat_score": 61.95,
+          "continuity_score": 8.35
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 60.23,
+          "continuity_score": 19.34
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": 58.93,
+          "continuity_score": 9.4
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 55.46,
+          "continuity_score": 9.39
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 53.98,
+          "continuity_score": 4.72
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 53.38,
+          "continuity_score": 11.35
+        }
+      ]
+    },
+    {
+      "date": "2026-03-11",
+      "items": [
+        {
+          "theme": "首都都市圈",
+          "heat_score": 27.74,
+          "continuity_score": 5.46
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 17.17,
+          "continuity_score": 27.37
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 15.26,
+          "continuity_score": 5.92
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 14.26,
+          "continuity_score": 4.57
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": 12.04,
+          "continuity_score": 16.11
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 5.97,
+          "continuity_score": 2.63
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": 5.63,
+          "continuity_score": 9.99
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 4.15,
+          "continuity_score": 18.86
+        },
+        {
+          "theme": "美国行动",
+          "heat_score": 2.4,
+          "continuity_score": -8.77
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 0.93,
+          "continuity_score": 5.54
+        }
+      ]
+    },
+    {
+      "date": "2026-03-12",
+      "items": [
+        {
+          "theme": "首都都市圈",
+          "heat_score": 26.07,
+          "continuity_score": 3.95
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 19.74,
+          "continuity_score": -4.27
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 11.79,
+          "continuity_score": 0.09
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 7.42,
+          "continuity_score": -4.66
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": 4.79,
+          "continuity_score": -19.15
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 4.52,
+          "continuity_score": -3.61
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": -0.1,
+          "continuity_score": -9.82
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": -0.5,
+          "continuity_score": -8.01
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": -3.87,
+          "continuity_score": -10.56
+        },
+        {
+          "theme": "海上火箭回收",
+          "heat_score": -5.06,
+          "continuity_score": -17.23
+        }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "items": [
+        {
+          "theme": "首都都市圈",
+          "heat_score": 27.14,
+          "continuity_score": 4.39
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 18.6,
+          "continuity_score": 2.7
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 14.48,
+          "continuity_score": -8.37
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 14.41,
+          "continuity_score": -4.53
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 5.04,
+          "continuity_score": -10.66
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 0.59,
+          "continuity_score": -8.0
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": -3.82,
+          "continuity_score": -19.45
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": -7.12,
+          "continuity_score": -11.74
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": -8.27,
+          "continuity_score": -5.17
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": -9.85,
+          "continuity_score": -18.75
+        }
+      ]
+    },
+    {
+      "date": "2026-03-16",
+      "items": [
+        {
+          "theme": "春节档电影",
+          "heat_score": 54.77,
+          "continuity_score": 1.6
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 54.29,
+          "continuity_score": 8.35
+        },
+        {
+          "theme": "字节Seedance",
+          "heat_score": 47.62,
+          "continuity_score": -14.24
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": 43.61,
+          "continuity_score": -1.77
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 43.18,
+          "continuity_score": 7.96
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 42.02,
+          "continuity_score": 2.81
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 41.35,
+          "continuity_score": -8.79
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": 39.82,
+          "continuity_score": -6.15
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 34.94,
+          "continuity_score": -4.85
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 34.63,
+          "continuity_score": 1.94
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "items": [
+        {
+          "theme": "首都都市圈",
+          "heat_score": 31.27,
+          "continuity_score": 6.36
+        },
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 19.16,
+          "continuity_score": -12.52
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 6.81,
+          "continuity_score": 7.55
+        },
+        {
+          "theme": "美国行动",
+          "heat_score": -0.37,
+          "continuity_score": -6.96
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": -3.61,
+          "continuity_score": -4.7
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": -4.64,
+          "continuity_score": -1.31
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": -7.43,
+          "continuity_score": -14.11
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": -12.9,
+          "continuity_score": 0.94
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": -13.12,
+          "continuity_score": -14.4
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": -17.17,
+          "continuity_score": -9.36
+        }
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "items": [
+        {
+          "theme": "春节AI大战",
+          "heat_score": 79.99,
+          "continuity_score": 10.07
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 77.9,
+          "continuity_score": 6.21
+        },
+        {
+          "theme": "字节Seedance",
+          "heat_score": 73.23,
+          "continuity_score": 5.59
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 72.49,
+          "continuity_score": 3.75
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": 57.85,
+          "continuity_score": -3.58
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 57.27,
+          "continuity_score": -11.18
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 56.48,
+          "continuity_score": 8.44
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": 55.66,
+          "continuity_score": 0.72
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": 53.89,
+          "continuity_score": -0.64
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 53.66,
+          "continuity_score": -2.15
+        }
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "items": [
+        {
+          "theme": "春节AI大战",
+          "heat_score": 8.47,
+          "continuity_score": 20.56
+        },
+        {
+          "theme": "字节Seedance",
+          "heat_score": -1.43,
+          "continuity_score": 12.57
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": -8.64,
+          "continuity_score": 11.87
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": -9.96,
+          "continuity_score": 10.39
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": -11.48,
+          "continuity_score": -2.07
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": -13.44,
+          "continuity_score": 0.42
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": -15.97,
+          "continuity_score": -0.15
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": -17.24,
+          "continuity_score": -1.03
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": -18.91,
+          "continuity_score": -10.65
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": -19.13,
+          "continuity_score": 0.46
+        }
+      ]
+    },
+    {
+      "date": "2026-03-20",
+      "items": [
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 82.04,
+          "continuity_score": 5.77
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": 26.3,
+          "continuity_score": -10.08
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": -0.27,
+          "continuity_score": -15.55
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": -0.71,
+          "continuity_score": -16.78
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": -0.89,
+          "continuity_score": -14.81
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": -9.2,
+          "continuity_score": -22.45
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": -15.79,
+          "continuity_score": -21.85
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": -17.37,
+          "continuity_score": -21.24
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": -20.07,
+          "continuity_score": -28.81
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": -20.35,
+          "continuity_score": -26.16
+        }
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "items": [
+        {
+          "theme": "太空光伏九大第一",
+          "heat_score": 40.34,
+          "continuity_score": 30.08
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": -9.08,
+          "continuity_score": -24.69
+        },
+        {
+          "theme": "太空光伏",
+          "heat_score": -13.83,
+          "continuity_score": -10.16
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": -33.1,
+          "continuity_score": -22.83
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": -38.3,
+          "continuity_score": -34.02
+        },
+        {
+          "theme": "2026科技春晚",
+          "heat_score": -42.15,
+          "continuity_score": -39.24
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": -43.78,
+          "continuity_score": -36.12
+        },
+        {
+          "theme": "美国行动",
+          "heat_score": -43.88,
+          "continuity_score": -41.0
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": -45.08,
+          "continuity_score": -29.63
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": -49.16,
+          "continuity_score": -35.37
+        }
+      ]
+    },
+    {
+      "date": "2026-03-24",
+      "items": [
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 86.82,
+          "continuity_score": -6.28
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 78.1,
+          "continuity_score": -9.86
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 77.83,
+          "continuity_score": -10.35
+        },
+        {
+          "theme": "海上火箭回收",
+          "heat_score": 77.4,
+          "continuity_score": -8.54
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": 74.51,
+          "continuity_score": -17.52
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 74.29,
+          "continuity_score": -9.42
+        },
+        {
+          "theme": "尼帕病毒",
+          "heat_score": 71.42,
+          "continuity_score": -9.41
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": 70.92,
+          "continuity_score": -3.69
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 67.96,
+          "continuity_score": -9.54
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": 63.4,
+          "continuity_score": -4.85
+        }
+      ]
+    },
+    {
+      "date": "2026-03-25",
+      "items": [
+        {
+          "theme": "字节Seedance",
+          "heat_score": 81.23,
+          "continuity_score": 33.19
+        },
+        {
+          "theme": "春节AI大战",
+          "heat_score": 79.35,
+          "continuity_score": 37.64
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": 70.14,
+          "continuity_score": 40.93
+        },
+        {
+          "theme": "广州世界杯",
+          "heat_score": 69.45,
+          "continuity_score": 36.04
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 63.58,
+          "continuity_score": 26.82
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": 62.05,
+          "continuity_score": 25.69
+        },
+        {
+          "theme": "2025年科技利润榜",
+          "heat_score": 61.68,
+          "continuity_score": 22.1
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": 60.95,
+          "continuity_score": 21.81
+        },
+        {
+          "theme": "AI内容标识",
+          "heat_score": 60.73,
+          "continuity_score": 30.8
+        },
+        {
+          "theme": "豆包十大核心",
+          "heat_score": 60.61,
+          "continuity_score": 23.65
+        }
+      ]
+    },
+    {
+      "date": "2026-03-26",
+      "items": [
+        {
+          "theme": "海上火箭回收",
+          "heat_score": 4.11,
+          "continuity_score": 4.35
+        },
+        {
+          "theme": "春节五大消费",
+          "heat_score": 1.62,
+          "continuity_score": 8.39
+        },
+        {
+          "theme": "AI变压器",
+          "heat_score": -6.55,
+          "continuity_score": -1.69
+        },
+        {
+          "theme": "首都都市圈",
+          "heat_score": -7.33,
+          "continuity_score": 5.14
+        },
+        {
+          "theme": "mRNA技术",
+          "heat_score": -10.96,
+          "continuity_score": -5.06
+        },
+        {
+          "theme": "美国行动",
+          "heat_score": -12.84,
+          "continuity_score": 0.1
+        },
+        {
+          "theme": "电子材料涨价",
+          "heat_score": -15.84,
+          "continuity_score": 6.8
+        },
+        {
+          "theme": "春节档电影",
+          "heat_score": -15.93,
+          "continuity_score": -0.97
+        },
+        {
+          "theme": "2026年2月事件前瞻",
+          "heat_score": -16.72,
+          "continuity_score": -0.1
+        },
+        {
+          "theme": "电科蓝天IPO",
+          "heat_score": -19.07,
+          "continuity_score": -1.36
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+:root {
+  color-scheme: dark;
+  font-family: "Space Grotesk", "Noto Sans SC", system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(66, 98, 255, 0.2), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255, 111, 60, 0.18), transparent 24%),
+    #050816;
+  color: #f3f5ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 360px 1fr 320px;
+  gap: 0;
+}
+
+.panel {
+  padding: 28px 24px;
+  background: rgba(7, 12, 30, 0.88);
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(18px);
+}
+
+.right-panel {
+  border-right: 0;
+  border-left: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.viewport {
+  min-height: 100vh;
+}
+
+.eyebrow {
+  color: #7cc6ff;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+}
+
+.lede {
+  color: #b7c0ea;
+  line-height: 1.65;
+  margin: 18px 0 0;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.stat-card,
+.detail-card,
+.empty-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 14px 16px;
+}
+
+.stat-card span {
+  display: block;
+  color: #a0acd7;
+  font-size: 12px;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 26px;
+}
+
+.controls {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.controls button,
+.theme-chip {
+  background: linear-gradient(135deg, rgba(255, 111, 60, 0.18), rgba(121, 109, 255, 0.14));
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #fff3ef;
+  border-radius: 14px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.controls button:hover,
+.theme-chip:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.controls label {
+  display: grid;
+  gap: 8px;
+  color: #c6cff8;
+  font-size: 14px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.section-title {
+  margin: 26px 0 12px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #7cc6ff;
+}
+
+.theme-list {
+  display: grid;
+  gap: 10px;
+}
+
+.theme-chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  text-align: left;
+  width: 100%;
+}
+
+.theme-chip.active {
+  border-color: color-mix(in srgb, var(--chip-color) 70%, white 30%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--chip-color) 55%, transparent);
+}
+
+.theme-chip span {
+  max-width: 68%;
+  font-weight: 700;
+}
+
+.theme-chip small {
+  color: #bfc8f3;
+}
+
+.meta-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #b7c0ea;
+  line-height: 1.7;
+}
+
+.detail-title {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.detail-card,
+.empty-card {
+  color: #dfe5ff;
+  line-height: 1.7;
+}
+
+.empty-card code {
+  color: #ffd9a8;
+}
+
+.hover-card {
+  min-width: 152px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(4, 8, 20, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 12px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+}
+
+.hover-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.axis-label {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(5, 10, 24, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #eef4ff;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+}
+
+.loading-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #050816;
+  color: #dfe5ff;
+  font-size: 18px;
+}
+
+@media (max-width: 1180px) {
+  .app-shell {
+    grid-template-columns: 320px 1fr;
+  }
+
+  .right-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    border: 0;
+    min-height: auto;
+  }
+
+  .viewport {
+    min-height: 62vh;
+  }
+}
