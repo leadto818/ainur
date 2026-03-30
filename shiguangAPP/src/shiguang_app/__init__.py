@@ -1,0 +1,2 @@
+"""Shiguang ETF tracking app."""
+
